@@ -1,8 +1,8 @@
 # Interpretation of Fired Status Code for Plastic Scintillator Strip
-> This is an interpretation of code for fired status of plastic scintillator strip with both-end readout. Note that for each end, there are two readout channels under very high resolution (25 picoseconds) mode and hight resolution (25 picoseconds) of High Performance Time Digital Converter (HPTDC) of CERN.
+> This is an interpretation of code for fired status of plastic scintillator strip with both-end readout. Note that for each end, there are two readout channels under _very high resolution_ (25 picoseconds) mode and _hight resolution_ (25 picoseconds) of High Performance Time Digital Converter (**HPTDC**) of __CERN__.
 > List of codes and their meaning:
-* (V: very high resolution mode of HPTDC; H: high resolution mode of HPTDC)
-* (U: upper end of the plastic scintillator strip; D: down end of the plastic scintillator strip)
+* (**V**: very high resolution mode of HPTDC; **H**: high resolution mode of HPTDC)
+* (**U**: upper end of the plastic scintillator strip; **D**: down end of the plastic scintillator strip)
 
 1. -2: not assigned;
 1. -1: error code, not supposed to happen;
